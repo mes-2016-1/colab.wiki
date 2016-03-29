@@ -9,6 +9,6 @@
 * Grupo de Estudos
     * Guia oficial do Django
 * Testes de Aceitação
-    * Cadastro de usuário
-    * Acesso ao sistema
-    * Edição de perfil
+    * Cadastro de usuário: #1
+    * Edição de perfil: #2
+    * Acesso ao sistema: #3
