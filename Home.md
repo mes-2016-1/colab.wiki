@@ -15,6 +15,6 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 * Grupo de Estudos
     * Guia oficial do Django
 * Testes de Aceitação
-    * Cadastro de usuário: [#1](../../issues/1)
-    * Edição de perfil: [#2](../../issues/2)
-    * Acesso ao sistema: [#3](../../issues/3)
+    * Cadastro de usuário: [#1](../../colab/issues/1)
+    * Edição de perfil: [#2](../../colab/issues/2)
+    * Acesso ao sistema: [#3](../../colab/issues/3)
