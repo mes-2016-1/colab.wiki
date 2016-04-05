@@ -30,5 +30,5 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Documentar a execução dos testes de aceitação: [#8](../../colab/issues/8)
 * Investigar nova ferramenta para integração com o Colab
 * Bugs
-    * [#152](https://github.com/colab/colab/issues/152)
+    * Gráfico de Colaboração por Tipo exibindo informações de todos [#10](../../colab/issues/10)
     * [#154](https://github.com/colab/colab/issues/154)
