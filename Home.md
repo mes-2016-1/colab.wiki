@@ -13,11 +13,11 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 
 #### Tarefas
 * Grupo de Estudos
-    * Guia oficial do Django
+    * Guia oficial do Django [Finalizada]
 * Testes de Aceitação
-    * Cadastro de usuário: [#1](../../colab/issues/1) [Finalizado]
-    * Edição de perfil: [#2](../../colab/issues/2) []
-    * Acesso ao sistema: [#3](../../colab/issues/3) []
+    * Cadastro de usuário: [#1](../../colab/issues/1) [Finalizada]
+    * Edição de perfil: [#2](../../colab/issues/2) [Não Finalizada]
+    * Acesso ao sistema: [#3](../../colab/issues/3) [Não Finalizada]
 
 ### Sprint 2
 
