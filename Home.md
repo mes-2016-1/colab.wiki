@@ -27,3 +27,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 * Testes de Aceitação
     * Edição de perfil: [#2](../../colab/issues/2)
     * Acesso ao sistema: [#3](../../colab/issues/3)
+* Investigar nova ferramenta para integração com o Colab
+* Bugs
+    * [#152](https://github.com/colab/colab/issues/152)
+    * [#154](https://github.com/colab/colab/issues/154)
