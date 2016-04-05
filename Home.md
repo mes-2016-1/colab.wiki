@@ -29,6 +29,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Acesso ao sistema: [#3](../../colab/issues/3)
     * Documentar a execução dos testes de aceitação: [#8](../../colab/issues/8)
 * Investigar nova ferramenta para integração com o Colab
+* Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
 * Bugs
     * Gráfico de Colaboração por Tipo exibindo informações de todos [#10](../../colab/issues/10)
     * [#154](https://github.com/colab/colab/issues/154)
