@@ -9,7 +9,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 ## Planejamento
 
 ### Sprint 1
-> [22 de Março a 31 de Março](../../milestones/Sprint%201)
+> [22 de Março a 31 de Março](../milestones/Sprint%201)
 
 #### Tarefas
 * Grupo de Estudos
@@ -21,7 +21,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 
 ### Sprint 2
 
-> [05 de Abril a 14 de Abril](../../milestones/Sprint%202)
+> [05 de Abril a 14 de Abril](../milestones/Sprint%202)
 
 #### Tarefas
 * Testes de Aceitação
