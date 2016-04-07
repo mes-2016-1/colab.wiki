@@ -52,8 +52,3 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Carregar arquivos estáticos na execução dos testes com Behave [#4](../../colab/issues/4) [Finalizada]
         * [@emiliemorais](https://github.com/emiliemorais)
         * [@gabrielssilva](https://github.com/gabrielssilva)
-
-
-### Pendências
-
-* Criar MR dos testes de aceitação e da documentação dos testes
