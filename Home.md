@@ -49,7 +49,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/9)
     * Automaticamente configurar o mailman [#12](../../colab/issues/9)
     * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
-        * [@italopaiva](https://github.com/italopaiva) [Finalizada]
+        * [@italopaiva](https://github.com/italopaiva)
         * [@matheus-fga](https://github.com/matheus-fga)
 
 
