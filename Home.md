@@ -40,16 +40,17 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Acesso ao sistema: [#3](../../colab/issues/3) [Finalizada]
         * Emilie Morais: [@emiliemorais](https://github.com/emiliemorais)  
         * Italo Paiva: [@italopaiva](https://github.com/italopaiva) 
-    * Documentar a execução dos testes de aceitação: [#8](../../colab/issues/8)
-        * [@emiliemorais](https://github.com/emiliemorais) [Finalizada]
-        * [@italopaiva](https://github.com/italopaiva) [Finalizada]
-* Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/9)
-* Automaticamente configurar o mailman [#12](../../colab/issues/9)
-* Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
-    * [@italopaiva](https://github.com/italopaiva) [Finalizada]
-    * [@matheus-fga](https://github.com/matheus-fga)
+    * Documentar a execução dos testes de aceitação: [#8](../../colab/issues/8) [Finalizada]
+        * [@emiliemorais](https://github.com/emiliemorais)
+        * [@italopaiva](https://github.com/italopaiva)
 * Bugs
     * [#154](https://github.com/colab/colab/issues/154)
+* Outras tarefas
+    * Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/9)
+    * Automaticamente configurar o mailman [#12](../../colab/issues/9)
+    * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
+        * [@italopaiva](https://github.com/italopaiva) [Finalizada]
+        * [@matheus-fga](https://github.com/matheus-fga)
 
 
 ### Pendências
