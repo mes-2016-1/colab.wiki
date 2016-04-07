@@ -16,8 +16,16 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
     * Guia oficial do Django [Finalizada]
 * Testes de Aceitação
     * Cadastro de usuário: [#1](../../colab/issues/1) [Finalizada]
+        * [@caiquepereira](https://github.com/caiquepereira)
+        * [@gabrielssilva](https://github.com/gabrielssilva)
+        * [@matheus-fga](https://github.com/matheus-fga)
     * Edição de perfil: [#2](../../colab/issues/2) [Não Finalizada]
+        * [@caiquepereira](https://github.com/caiquepereira)
+        * [@gabrielssilva](https://github.com/gabrielssilva)
+        * [@matheus-fga](https://github.com/matheus-fga)
     * Acesso ao sistema: [#3](../../colab/issues/3) [Não Finalizada]
+        * Emilie Morais: [@emiliemorais](https://github.com/emiliemorais)  
+        * Italo Paiva: [@italopaiva](https://github.com/italopaiva)  
 
 ### Sprint 2
 
@@ -25,11 +33,25 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 
 #### Tarefas
 * Testes de Aceitação
-    * Edição de perfil: [#2](../../colab/issues/2)
-    * Acesso ao sistema: [#3](../../colab/issues/3)
+    * Edição de perfil: [#2](../../colab/issues/2) [Finalizada]
+        * [@caiquepereira](https://github.com/caiquepereira)
+        * [@gabrielssilva](https://github.com/gabrielssilva)
+        * [@matheus-fga](https://github.com/matheus-fga)
+    * Acesso ao sistema: [#3](../../colab/issues/3) [Finalizada]
+        * Emilie Morais: [@emiliemorais](https://github.com/emiliemorais)  
+        * Italo Paiva: [@italopaiva](https://github.com/italopaiva) 
     * Documentar a execução dos testes de aceitação: [#8](../../colab/issues/8)
-* Investigar nova ferramenta para integração com o Colab
+        * [@emiliemorais](https://github.com/emiliemorais) [Finalizada]
+        * [@italopaiva](https://github.com/italopaiva) [Finalizada]
+* Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/9)
+* Automaticamente configurar o mailman [#12](../../colab/issues/9)
 * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
+    * [@italopaiva](https://github.com/italopaiva) [Finalizada]
+    * [@matheus-fga](https://github.com/matheus-fga)
 * Bugs
-    * Gráfico de Colaboração por Tipo exibindo informações de todos [#10](../../colab/issues/10)
     * [#154](https://github.com/colab/colab/issues/154)
+
+
+### Pendências
+
+* Criar MR dos testes de aceitação e da documentação dos testes
