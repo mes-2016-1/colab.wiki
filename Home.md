@@ -44,11 +44,23 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
         * [@emiliemorais](https://github.com/emiliemorais)
         * [@italopaiva](https://github.com/italopaiva)
 * Outras tarefas
-    * Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/11)
-    * Automaticamente configurar o mailman [#12](../../colab/issues/12)
+    * Investigar nova ferramenta para integração com o Colab [#11](../../colab/issues/11) [Finalizada]
+    * Automaticamente configurar o mailman [#12](../../colab/issues/12) [Retirada]
         * [@italopaiva](https://github.com/italopaiva)
         * [@matheus-fga](https://github.com/matheus-fga)
-    * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
+    * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9) [Não Finalizada]
     * Carregar arquivos estáticos na execução dos testes com Behave [#4](../../colab/issues/4) [Finalizada]
         * [@emiliemorais](https://github.com/emiliemorais)
         * [@gabrielssilva](https://github.com/gabrielssilva)
+
+
+### Sprint 3
+
+> [26 de Abril a 05 de Maio](../milestones/Sprint%203)
+
+#### Tarefas
+* Agrupar as listas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+* Adicionar filtros de ordenação na página de gerenciamento de inscrições [#15](../../colab/issues/15)
+* Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
+    * [@emiliemorais](https://github.com/emiliemorais)
+    * [@caiquepereira](https://github.com/caiquepereira)
