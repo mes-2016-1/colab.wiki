@@ -60,7 +60,12 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 
 #### Tarefas
 * Agrupar as listas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+    * [@emiliemorais](https://github.com/emiliemorais)
+    * [@caiquepereira](https://github.com/caiquepereira)
 * Adicionar filtros de ordenação na página de gerenciamento de inscrições [#15](../../colab/issues/15)
+    * [@gabrielssilva](https://github.com/gabrielssilva)
+    * [@italopaiva](https://github.com/italopaiva)
+    * [@matheus-fga](https://github.com/matheus-fga)
 * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
