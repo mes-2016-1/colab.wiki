@@ -59,13 +59,13 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 > [26 de Abril a 05 de Maio](../milestones/Sprint%203)
 
 #### Tarefas
-* Agrupar as listas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
 * Adicionar filtros de ordenação na página de gerenciamento de inscrições [#15](../../colab/issues/15)
     * [@gabrielssilva](https://github.com/gabrielssilva)
     * [@italopaiva](https://github.com/italopaiva)
     * [@matheus-fga](https://github.com/matheus-fga)
-* Adicionar validação de email na edição do perfil [#9](../../colab/issues/9)
+* Adicionar validação de email na edição do perfil [#9](../../colab/issues/9) [Finalizada]
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
