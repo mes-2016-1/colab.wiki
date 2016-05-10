@@ -59,7 +59,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 > [26 de Abril a 05 de Maio](../milestones/Sprint%203)
 
 #### Tarefas
-* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)[Não finalizada]
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
 * Adicionar filtros de ordenação na página de gerenciamento de inscrições [#15](../../colab/issues/15)
@@ -69,3 +69,22 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 * Adicionar validação de email na edição do perfil [#9](../../colab/issues/9) [Finalizada]
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
+
+### Sprint 4
+
+> [10 de Maio a 19 de Maio](../milestones/Sprint%204)
+
+#### Tarefas
+* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+    * [@emiliemorais](https://github.com/emiliemorais)
+    * [@caiquepereira](https://github.com/caiquepereira)
+* Mudar view de sign up para class-based view [#17](../../colab/issues/17)
+   * [@emiliemorais](https://github.com/emiliemorais)
+   * [@italopaiva](https://github.com/italopaiva)
+* Corrigir bug na busca avançada [#18](../../colab/issues/18)
+   * [@emiliemorais](https://github.com/emiliemorais)
+   * [@italopaiva](https://github.com/italopaiva)
+* Criar estrutura básica do plugin Taiga [#19](../../colab/issues/19)
+        * [@caiquepereira](https://github.com/caiquepereira)
+        * [@gabrielssilva](https://github.com/gabrielssilva)
+        * [@matheus-fga](https://github.com/matheus-fga)
