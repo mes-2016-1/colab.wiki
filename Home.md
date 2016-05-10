@@ -75,7 +75,7 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 > [10 de Maio a 19 de Maio](../milestones/Sprint%204)
 
 #### Tarefas
-* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)
+* Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)[Finalizada]
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
 * Mudar view de sign up para class-based view [#17](../../colab/issues/17)
@@ -85,6 +85,6 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
    * [@emiliemorais](https://github.com/emiliemorais)
    * [@italopaiva](https://github.com/italopaiva)
 * Criar estrutura básica do plugin Taiga [#19](../../colab/issues/19)
-        * [@caiquepereira](https://github.com/caiquepereira)
-        * [@gabrielssilva](https://github.com/gabrielssilva)
-        * [@matheus-fga](https://github.com/matheus-fga)
+   * [@caiquepereira](https://github.com/caiquepereira)
+   * [@gabrielssilva](https://github.com/gabrielssilva)
+   * [@matheus-fga](https://github.com/matheus-fga)
