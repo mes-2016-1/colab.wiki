@@ -78,13 +78,13 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 * Identificar as listas privadas de email na página de gerenciamento de inscrições [#16](../../colab/issues/16)[Finalizada]
     * [@emiliemorais](https://github.com/emiliemorais)
     * [@caiquepereira](https://github.com/caiquepereira)
-* Mudar view de sign up para class-based view [#17](../../colab/issues/17)
+* Mudar view de sign up para class-based view [#17](../../colab/issues/17) [Finalizada]
    * [@emiliemorais](https://github.com/emiliemorais)
    * [@italopaiva](https://github.com/italopaiva)
-* Corrigir bug na busca avançada [#18](../../colab/issues/18)
+* Corrigir bug na busca avançada [#18](../../colab/issues/18) [Desalocada]
    * [@emiliemorais](https://github.com/emiliemorais)
    * [@italopaiva](https://github.com/italopaiva)
-* Criar estrutura básica do plugin Taiga [#19](../../colab/issues/19)
+* Criar estrutura básica do plugin Taiga [#19](../../colab/issues/19) [Finalizada]
    * [@caiquepereira](https://github.com/caiquepereira)
    * [@gabrielssilva](https://github.com/gabrielssilva)
 * Expor o taiga pelo plugin do colab [#20](../../colab/issues/20)
