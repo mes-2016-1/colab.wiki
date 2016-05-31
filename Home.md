@@ -1,10 +1,11 @@
 # Manutenção e Evolução de Software: Colab
 
 Caique Pereira: [@caiquepereira](https://github.com/caiquepereira)  
-Emilie Morais: [@emiliemorais](https://github.com/emiliemorais)  
+Eduardo Moreira: [@emiliemorais](https://github.com/eduardomoreira)  
 Gabriel Silva: [@gabrielssilva](https://github.com/gabrielssilva)  
 Italo Paiva: [@italopaiva](https://github.com/italopaiva)  
 Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)  
+
 
 ## Planejamento
 
@@ -87,11 +88,16 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 * Criar estrutura básica do plugin Taiga [#19](../../colab/issues/19) [Finalizada]
    * [@caiquepereira](https://github.com/caiquepereira)
    * [@gabrielssilva](https://github.com/gabrielssilva)
-* Expor o taiga pelo plugin do colab [#20](../../colab/issues/20)
+* Expor o taiga pelo plugin do colab [#20](../../colab/issues/20) [Finalizada]
    * [@caiquepereira](https://github.com/caiquepereira)
    * [@gabrielssilva](https://github.com/gabrielssilva)
    * [@matheus-fga](https://github.com/matheus-fga)
-* Buscar listas para inscrição [#21] (../../colab/issues/21) 
+* Buscar listas para inscrição [#21] (../../colab/issues/21) [Finalizada]
    * [@emiliemorais](https://github.com/emiliemorais)
    * [@italopaiva](https://github.com/italopaiva)
    * [@matheus-fga](https://github.com/matheus-fga)
+
+
+### Sprint 5
+
+> [31 de Maio a 09 de Junho](../milestones/Sprint%205)
