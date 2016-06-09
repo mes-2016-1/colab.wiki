@@ -1,7 +1,8 @@
 # Manutenção e Evolução de Software: Colab
 
 Caique Pereira: [@caiquepereira](https://github.com/caiquepereira)  
-Eduardo Moreira: [@emiliemorais](https://github.com/eduardomoreira)  
+Emilie Morais: [@emiliemorais](https://github.com/Emiliemorais)  
+Eduardo Moreira: [@eduardomoreira](https://github.com/eduardomoreira)  
 Gabriel Silva: [@gabrielssilva](https://github.com/gabrielssilva)  
 Italo Paiva: [@italopaiva](https://github.com/italopaiva)  
 Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)  
@@ -101,3 +102,15 @@ Matheus Silva: [@matheus-fga](https://github.com/matheus-fga)
 ### Sprint 5
 
 > [31 de Maio a 09 de Junho](../milestones/Sprint%205)
+
+#### Tarefas  
+* Refatorar template de gerenciamento das inscrições de e-mail [#24](https://github.com/mes-2016-1/colab/issues/24) [Finalizada] 
+   * [@matheus-fga](https://github.com/matheus-fga) 
+* Adicionar o Taiga à busca global do Colab [#23](https://github.com/mes-2016-1/colab/issues/23) 
+   * Deixar o plugin 'pesquisável' pelo Colab [#27](https://github.com/mes-2016-1/colab/issues/27) 
+       * [@italopaiva](https://github.com/italopaiva) 
+   * Criar o Data Importer para o plugin do Taiga [#28](https://github.com/mes-2016-1/colab/issues/28) [Finalizada]
+       * [@gabrielssilva](https://github.com/gabrielssilva) 
+* Refatorar views do superarchives plugin [#25](https://github.com/mes-2016-1/colab/issues/25) 
+   * [@caiquepereira](https://github.com/caiquepereira) 
+   * [@EduardoMoreira](https://github.com/EduardoMoreira) 
